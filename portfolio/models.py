@@ -63,8 +63,7 @@ class Portfolio(models.Model):
     image_preview.short_description = "Aperçu"
      
     def __str__(self):
-        return self.title
-    
+        return self.title  
 
     def formatted_created_at(self):
         if self.created_at:
@@ -90,4 +89,4 @@ class Detail_portfolio(models.Model):
     portfolio = models.ForeignKey(Portfolio, on_delete=models.CASCADE, related_name='detail')
     overview = HTMLField(blank=True)
     challenge = HTMLField(blank=True)
-    solution = HTMLField
+    solution = HTMLField(blank=True)

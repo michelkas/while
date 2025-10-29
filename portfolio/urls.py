@@ -4,5 +4,5 @@ from . import views
 app_name = 'portfolio'
 
 urlpatterns = [
-    path('portfolio/<id_portfolio>', views.show_portofolio,name='show_portfolio' ),
+    path('portfolio/<pk>', views.show_portfolio,name='show_portfolio' ),
 ]

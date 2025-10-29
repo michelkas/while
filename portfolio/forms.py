@@ -4,7 +4,7 @@ from .models import Portfolio, Language
 class PortfolioForm(forms.ModelForm):
     class Meta:
         model = Portfolio
-        fields = ["title","category", "language", "rate","description", "image"]
+        fields = ["title","category", "language", "rate","link","description", "image"]
         labels = {
             "title":"titre", 
             "category":"categorie",
