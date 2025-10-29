@@ -1,0 +1,87 @@
+{% if testimonial %}
+    <section id="testimonials" class="testimonials section">
+
+        <!-- Section Title -->
+        <div class="container section-title" data-aos="fade-up">
+        <h2>Testimonials</h2>
+        <p>Necessitatibus eius consequatur ex aliquid fuga eum quidem sint consectetur velit</p>
+        </div><!-- End Section Title -->
+
+        <div class="container" data-aos="fade-up" data-aos-delay="100">
+
+        <div class="testimonials-slider swiper init-swiper">
+            <script type="application/json" class="swiper-config">
+            {
+                "loop": true,
+                "speed": 600,
+                "autoplay": {
+                "delay": 4000
+                },
+                "slidesPerView": 1,
+                "centeredSlides": true,
+                "spaceBetween": 20,
+                "pagination": {
+                "el": ".swiper-pagination",
+                "type": "bullets",
+                "clickable": true
+                },
+                "breakpoints": {
+                "768": {
+                    "slidesPerView": 1.5,
+                    "spaceBetween": 30
+                },
+                "1200": {
+                    "slidesPerView": 3,
+                    "spaceBetween": 40
+                }
+                }
+            }
+            </script>
+            <div class="swiper-wrapper">
+                    {% for testi in testimonial  %}
+                        <div class="swiper-slide">
+                            <div class="testimonial-card" data-aos="zoom-in" data-aos-delay="100">
+                            <div class="testimonial-header">
+                                <div class="user-avatar">
+                                <img src="{{testi.image.url}}" alt="Profile Image">
+                                </div>
+                                <div class="user-info">
+                                <h3>{{testi.fullname}}</h3>
+                                <span class="user-role">{{testi.role}}</span>
+                                <div class="rating">
+                                    <i class="bi bi-star-fill"></i>
+                                    <i class="bi bi-star-fill"></i>
+                                    <i class="bi bi-star-fill"></i>
+                                    <i class="bi bi-star-fill"></i>
+                                    <i class="bi bi-star-fill"></i>
+                                </div>
+                                </div>
+                            </div>
+                            <div class="testimonial-content">
+                                <div class="quote-mark">
+                                <i class="bi bi-quote"></i>
+                                </div>
+                                <p>{{testi.testimonial|safe}}</p>
+                            </div>
+                            <div class="testimonial-footer">
+                                <div class="company-badge">
+                                <i class="bi bi-building"></i>
+                                <span>While</span>
+                                </div>
+                                <div class="verified-badge">
+                                <i class="bi bi-patch-check-fill"></i>
+                                <span>Verified</span>
+                                </div>
+                            </div>
+                            </div>
+                        </div><!-- End testimonial item -->
+                    {% endfor %}
+
+            </div>
+            <div class="swiper-pagination"></div>
+        </div>
+
+        </div>
+
+    </section>
+{% endif %}

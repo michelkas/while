@@ -1,0 +1,43 @@
+<section id="services" class="services section">
+
+    <!-- Section Title -->
+    <div class="container section-title" data-aos="fade-up">
+      <h2>Services</h2>
+      <p>Necessitatibus eius consequatur ex aliquid fuga eum quidem sint consectetur velit</p>
+    </div><!-- End Section Title -->
+
+    <div class="container" data-aos="fade-up" data-aos-delay="100">
+
+      <div class="row gy-4">
+        {% for service in services  %}
+            <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="200">
+            <div class="service-card">
+                <div class="service-icon">
+                <i class="bi bi-{{service.icon}}"></i>
+                </div>
+                <h4><a href="service-details.html">{{service.title}}</a></h4>
+                <p>{{service.description|truncatewords:17|safe}}</p>
+                <div class="service-badge">Most Popular</div>
+                <a href="service-details.html" class="service-link">
+                <span>Apprendre d'Avantage</span>
+                <i class="bi bi-arrow-right"></i>
+                </a>
+            </div>
+            </div>
+        {% endfor %}
+
+      </div>
+
+      <div class="row mt-5">
+        <div class="col-12 text-center" data-aos="fade-up" data-aos-delay="400">
+          <div class="services-cta">
+            <h3>Ready to Transform Your Digital Presence?</h3>
+            <p>Let's discuss your project and create something amazing together</p>
+            <a href="service-details.html" class="btn btn-primary">Get Started Today</a>
+          </div>
+        </div>
+      </div>
+
+    </div>
+
+  </section>

@@ -1,0 +1,47 @@
+<section id="hero" class="hero section">
+
+    <div class="container">
+      <div class="row align-items-center">
+
+        <div class="col-lg-6" data-aos="fade-right" data-aos-delay="100">
+          <div class="hero-content">
+            <h1> {{welcome.title}} </h1>
+            <p>{{welcome.message}} </p>
+            <div class="hero-buttons">
+              <a href="#" class="btn btn-primary">Get Started</a>
+              <a href="#" class="btn btn-outline">Our Work</a>
+            </div>
+            <div class="hero-stats">
+              <div class="stat-item">
+                <span class="stat-number purecounter" data-purecounter-start="0" data-purecounter-end="150" data-purecounter-duration="1"></span>
+                <span class="stat-label">Projects Completed</span>
+              </div>
+              <div class="stat-item">
+                <span class="stat-number purecounter" data-purecounter-start="0" data-purecounter-end="95" data-purecounter-duration="1"></span>
+                <span class="stat-label">Client Satisfaction</span>
+              </div>
+              <div class="stat-item">
+                <span class="stat-number purecounter" data-purecounter-start="0" data-purecounter-end="{{team_count}}" data-purecounter-duration="1"></span>
+                <span class="stat-label">Team Members</span>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="col-lg-6" data-aos="fade-left" data-aos-delay="200">
+          <div class="hero-visual">
+            <div class="hero-image">
+              <img src=" {{welcome.image.url}}" alt="Digital Agency Hero" class="img-fluid">
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+    <div class="hero-bg-elements">
+      <div class="bg-shape shape-1"></div>
+      <div class="bg-shape shape-2"></div>
+      <div class="bg-particles"></div>
+    </div>
+
+  </section>

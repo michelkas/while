@@ -1,0 +1,48 @@
+{% if about %}
+    <section id="about" class="about section">
+
+        <div class="container" data-aos="fade-up" data-aos-delay="100">
+
+        <div class="row gy-5 align-items-center">
+
+            <div class="col-lg-5" data-aos="fade-right" data-aos-delay="200">
+            <div class="content">
+                <h6 class="subtitle">Decouvrez notre Histoire</h6>
+                <h2>{{about.title}}</h2>
+                <p>{{about.description|safe}} </p>
+
+                <ul class="features-list">
+                <li><i class="bi bi-check-circle-fill"></i><span>{{about.devise}}</span></li>
+                </ul>
+
+                <a href="#" class="btn btn-primary">Voir plus</a>
+            </div>
+            </div>
+
+            <div class="col-lg-7" data-aos="fade-left" data-aos-delay="300">
+            <div class="image-composition">
+                <div class="image-main">
+                <img src="{{about.image_1.url}}" alt="Modern office with a team working" class="img-fluid" loading="lazy">
+                </div>
+                <div class="image-secondary">
+                <img src="{{about.image_2.url}}" alt="Collaborative discussion" class="img-fluid" loading="lazy">
+                </div>
+                <div class="stats-card">
+                <div class="stats-item">
+                    <h3>{{year}}+</h3>
+                    <p>Années d'experience</p>
+                </div>
+                <div class="stats-item">
+                    <h3>500+</h3>
+                    <p>Happy Clients</p>
+                </div>
+                </div>
+            </div>
+            </div>
+
+        </div>
+
+        </div>
+
+    </section>
+{% endif %}
